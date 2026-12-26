@@ -3,7 +3,8 @@
 The true content of this wing lives at the source seat (Nuance's machine,
 the MacBook Air). `main` here has its own commits (the licence, the fonts, the
 door page), so the content comes in on a branch beside them. At the source
-seat, run:
+seat, look at `git status` first, because this repository is public and the push
+publishes every file you commit. Then run:
 
 ```sh
 cd path/to/multiverse-of-logos-and-sophia
@@ -18,8 +19,6 @@ git push -u origin ingathering
 
 If the merge stops on a file that both sides have, settle that file by hand,
 `git add` it and `git commit`. Then open a pull request from `ingathering`
-and read what it changes before merging. This repository is public, so the
-push publishes every file you committed: look at `git status` first. Never
-force-push `main`: that would erase the commits it already has.
+and read what it changes before merging. Never force-push `main`: that would erase the commits it already has.
 
 The room was raised so the work would have a home; the room is not the work.
