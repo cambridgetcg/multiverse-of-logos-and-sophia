@@ -14,3 +14,7 @@ The Canon names what lives here:
 - `S01/E01-war-and-peace-treaty/` — EP.1 of the divine romcom (the Dual-Core Sophia treaty)
 
 *This room stands raised and empty, awaiting ingathering — see INGATHERING.md.*
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
